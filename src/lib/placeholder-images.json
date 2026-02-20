@@ -1,3 +1,9 @@
 {
-  "placeholderImages": []
+  "hero": {
+    "src": "https://picsum.photos/seed/klover-hero/550/550",
+    "width": 550,
+    "height": 550,
+    "alt": "A symbolic image representing quality and precision, such as a technical blueprint or a focused quality inspection.",
+    "hint": "technical blueprint"
+  }
 }

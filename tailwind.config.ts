@@ -8,11 +8,17 @@ export default {
     './src/app/**/*.{js,ts,jsx,tsx,mdx}',
   ],
   theme: {
+    container: {
+      center: true,
+      padding: '1rem',
+      screens: {
+        '2xl': '1200px',
+      },
+    },
     extend: {
       fontFamily: {
         body: ['Inter', 'sans-serif'],
         headline: ['Inter', 'sans-serif'],
-        code: ['monospace'],
       },
       colors: {
         background: 'hsl(var(--background))',
@@ -67,9 +73,13 @@ export default {
         },
       },
       borderRadius: {
-        lg: 'var(--radius)',
-        md: 'calc(var(--radius) - 2px)',
-        sm: 'calc(var(--radius) - 4px)',
+        lg: `calc(var(--radius) + 4px)`,
+        md: `var(--radius)`,
+        sm: `calc(var(--radius) - 2px)`,
+      },
+      boxShadow: {
+        subtle: '0px 4px 12px rgba(0, 0, 0, 0.05)',
+        hover: '0px 6px 18px rgba(0, 0, 0, 0.08)',
       },
       keyframes: {
         'accordion-down': {
